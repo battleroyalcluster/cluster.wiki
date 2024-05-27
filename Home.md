@@ -1,21 +1,19 @@
 # Detailed Methodology & Walkthrough
 
-After gathering as much CEX (Binance, Coinbase, Kucoin, Bybit, OKX) Hot Wallets & Gas suppliers as possible using explorers, a simple Dune SQL request gathered about 2M5 CEX deposit addresses (the address a user sends assets to in order to deposit into a CEX) were collected.
 
-With Dune Dashboard once again, I filtered the CEX deposit addresses that received funds from at least 7 addresses that interacted with Layer Zero regularly (using an unofficial Dune Dashboard). 
+After gathering as many CEX (Binance, Coinbase, Kucoin, Bybit, OKX) hot wallets and gas suppliers as possible using explorers, a simple Dune SQL request collected about 2.5 million CEX deposit addresses (the addresses to which users send assets to deposit into a CEX).
 
-Those 7-300 sized clusters of active L0 addresses that share the same CEX deposit address were used by a script to form bigger clusters using addresses that interacted with the addresses of the cluster but not with the CEX deposit address. To limit false positive, an address had to be directly linked to at least 4 other addresses of the cluster to join the cluster. Final clusters of less than 20 addresses (21 with the CEX deposit address) were discarded.
+Using Dune Dashboard, I filtered the CEX deposit addresses that received funds from at least seven addresses that interacted regularly with Layer Zero (using an unofficial Dune Dashboard). These 7-300 sized clusters of active L0 addresses, which share the same CEX deposit address, were then used by a script to form bigger clusters. This was done by including addresses that interacted with the cluster addresses but not with the CEX deposit address. To limit false positives, an address had to be directly linked to at least four other addresses in the cluster to join it. Final clusters with fewer than 20 addresses (21 with the CEX deposit address) were discarded.
 
-That is the first layer of detection/proof. Every cluster has a big chunk of addresses that share the same CEX deposit address, and the addresses are linked to at least 4 other addresses of the cluster. This layer is fully automated with scripts and has, even though it's less that regular clusters due to the multiple interactions & the common CEX deposit address, a percentage of false positive addresses.
+This is the first layer of detection/proof. Every cluster has a significant portion of addresses that share the same CEX deposit address, and the addresses are linked to at least four other addresses in the cluster. This layer is fully automated with scripts and, despite being smaller than regular clusters due to the multiple interactions and common CEX deposit address, it still has a percentage of false positive addresses.
 
-This is where the second layer of detection/proof comes in handy. For every cluster in this report, every addresses has been scanned **manually**, the false positive evicted and on-chain arguments added to the description of the cluster. Those on-chain arguments are the second layer of detection/proof and varied: the addresses of the cluster executing the same transaction at the same time with the same amounts, a similar pattern of transaction for L0 activities etc... Plenty ressources were used, like LayerZero Scan, Dune, Debank, Arkham, Etherscan and else.
+The second layer of detection/proof comes into play here. For every cluster in this report, every address was scanned manually, false positives were removed, and on-chain arguments were added to the cluster description. These on-chain arguments, which vary, include addresses executing the same transaction at the same time with the same amounts, similar transaction patterns for L0 activities, etc. Numerous resources were used, such as LayerZero Scan, Dune, Debank, Arkham, Etherscan, and others.
 
-This second layer done 100% manually, even though it is not time efficient, is a way to ensure the sybil nature of the clusters and limit the number of false positive. It's also a way to demonstrate work has been done & the report is not simply a dump of a huge list of addresses.
+This second layer, done 100% manually, ensures the sybil nature of the clusters and limits the number of false positives. It also demonstrates that substantial work was done and the report is not just a dump of a huge list of addresses.
 
-The combination of the two layers, the cluster, the usage of the same CEX deposit address for a big part of the cluster & the similar on-chain activited manually reported makes for a good detection with as little false positive as possible.
+The combination of the two layers—the cluster usage of the same CEX deposit address for a significant part of the cluster and the similar on-chain activity manually reported—ensures good detection with as few false positives as possible.
 
-Activity predated of the Snapshot was screened over 14 blockchains
-Lastly, please note links on Arkham diagrams in this report are often missing. Arkham only supports 7 out of those 14 blockchains. 
+Activity predating the snapshot was screened across 14 blockchains. Lastly, please note that links to Arkham diagrams in this report are often missing, as Arkham only supports 7 out of these 14 blockchains.
 
 # Reward Address (If Eligible)
 
