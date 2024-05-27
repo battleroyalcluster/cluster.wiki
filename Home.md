@@ -713,44 +713,37 @@ Détails
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![Capture d'écran 2024-05-27 235615](https://github.com/battleroyalcluster/cluster/assets/170982857/17382556-f83f-4c71-8905-082c8886c295)
+![Capture d'écran 2024-05-27 235615](https://github.com/battleroyalcluster/cluster/assets/170982857/130b45f1-42e4-435f-8ba0-bfafa150a3f4)
+![Capture d'écran 2024-05-27 235427](https://github.com/battleroyalcluster/cluster/assets/170982857/dcb19884-a352-444e-a8aa-b03db01198f0)
+![Capture d'écran 2024-05-27 235417](https://github.com/battleroyalcluster/cluster/assets/170982857/cabd806e-aaf9-4d11-a2d6-f9ab6a8ceb61)
+![Capture d'écran 2024-05-27 235406](https://github.com/battleroyalcluster/cluster/assets/170982857/fffe63a4-a2b6-4884-a4cd-1dc5a6d20cbd)
+![Capture d'écran 2024-05-27 235358](https://github.com/battleroyalcluster/cluster/assets/170982857/cd20da08-39bd-4253-b2bb-ca213cc8ea56)
+![Capture d'écran 2024-05-27 235350](https://github.com/battleroyalcluster/cluster/assets/170982857/adec706f-b661-4f52-b36e-a36de357e785)
+![Capture d'écran 2024-05-27 235341](https://github.com/battleroyalcluster/cluster/assets/170982857/f2715f94-40ae-4030-b94b-13c2e75b0d2c)
+![Capture d'écran 2024-05-27 235331](https://github.com/battleroyalcluster/cluster/assets/170982857/db716776-f295-4767-9869-72a4f0f5b453)
+![Capture d'écran 2024-05-27 235320](https://github.com/battleroyalcluster/cluster/assets/170982857/7e5f12c9-d2b3-4f6c-b7cb-a4d51cbc0a6a)
+![Capture d'écran 2024-05-27 235310](https://github.com/battleroyalcluster/cluster/assets/170982857/3caaba89-b70a-450e-af01-d24da896a695)
+![Capture d'écran 2024-05-27 235301](https://github.com/battleroyalcluster/cluster/assets/170982857/5f11eb11-8688-4f5f-bb0b-b9f0427ae84c)
+![Capture d'écran 2024-05-27 235252](https://github.com/battleroyalcluster/cluster/assets/170982857/26f09051-19e2-4c2e-aec3-69be98d707d4)
+![Capture d'écran 2024-05-27 235244](https://github.com/battleroyalcluster/cluster/assets/170982857/73dff81b-f562-4fb5-a63b-e66440f68d9e)
+![Capture d'écran 2024-05-27 235237](https://github.com/battleroyalcluster/cluster/assets/170982857/43614984-7e87-468e-9a4c-f5cf67c9fcf8)
+![Capture d'écran 2024-05-27 235228](https://github.com/battleroyalcluster/cluster/assets/170982857/5101bf57-b0c0-4315-b40f-c4657871c89c)
+![Capture d'écran 2024-05-27 235221](https://github.com/battleroyalcluster/cluster/assets/170982857/73669bae-b56d-4560-ac33-f3dbb6924cde)
+![Capture d'écran 2024-05-27 235213](https://github.com/battleroyalcluster/cluster/assets/170982857/d5ce3eaa-cc83-4fb7-a83f-2551045ee1f5)
+![Capture d'écran 2024-05-27 235205](https://github.com/battleroyalcluster/cluster/assets/170982857/7966a55e-5000-44d8-afdc-78e5cbe4fe90)
+![Capture d'écran 2024-05-27 235155](https://github.com/battleroyalcluster/cluster/assets/170982857/7a5308c5-cd5c-4ac2-8f83-db9d6c5cc569)
+![Capture d'écran 2024-05-27 232841](https://github.com/battleroyalcluster/cluster/assets/170982857/db017d71-2996-4082-afc6-9c2963914dbc)
+![Capture d'écran 2024-05-27 232828](https://github.com/battleroyalcluster/cluster/assets/170982857/49f21d68-18b8-4f80-9dc6-f7c15eed4669)
+![Capture d'écran 2024-05-27 232806](https://github.com/battleroyalcluster/cluster/assets/170982857/f48ebc35-ff67-4408-a13f-f5eca47d2d82)
+![Capture d'écran 2024-05-27 232757](https://github.com/battleroyalcluster/cluster/assets/170982857/cfb572f3-0426-4fd8-81dd-9a9b4a17affb)
+![Capture d'écran 2024-05-27 232746](https://github.com/battleroyalcluster/cluster/assets/170982857/5c0d819a-442c-4eb2-ba7d-cb461f1f5efa)
+![Capture d'écran 2024-05-27 232736](https://github.com/battleroyalcluster/cluster/assets/170982857/b1529d8e-8ee0-43cc-a30b-96f7351227a3)
+![Capture d'écran 2024-05-27 232719](https://github.com/battleroyalcluster/cluster/assets/170982857/d6d02eab-76e2-44e8-852e-34e0a652d08d)
+![Capture d'écran 2024-05-27 232708](https://github.com/battleroyalcluster/cluster/assets/170982857/da7b18fd-c6a5-40ed-b601-4bf28449d2fe)
+![Capture d'écran 2024-05-27 232655](https://github.com/battleroyalcluster/cluster/assets/170982857/b3f9f960-6277-48a0-bd3e-c93714f97ab6)
+![Capture d'écran 2024-05-27 232637](https://github.com/battleroyalcluster/cluster/assets/170982857/a0548cdc-5bd9-4965-a049-0e8267ef618a)
+![Capture d'écran 2024-05-27 232624](https://github.com/battleroyalcluster/cluster/assets/170982857/75366d77-84a0-49fa-ae6c-c4829820d15a)
 
 
 
